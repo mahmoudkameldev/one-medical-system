@@ -1,0 +1,9 @@
+{
+    "name": "erp-system",
+    "private": true,
+    "description": "your description app",
+    "packageManager": "yarn@4.9.2",
+    "main": "./index.ts",
+    "version": "1.0.0",
+    "type": "module"
+}

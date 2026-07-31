@@ -1,0 +1,29 @@
+{
+    "extends": "./tsconfig.base.json",
+    "compilerOptions": {
+        "lib": ["ES2023", "DOM"],
+        "module": "esnext",
+        "types": ["vite/client"],
+
+        /* Bundler mode */
+        "moduleResolution": "bundler",
+        "jsx": "react-jsx",
+
+        "paths": {
+            "@app/*": ["./src/app/*"],
+            "@packages/*": ["./packages/*"],
+            "@constants/*": ["./shared/constants/*"],
+            "@enums/*": ["./shared/enums/*"],
+            "@i18n/*": ["./shared/i18n/*"],
+            "@schema/*": ["./shared/schema/*"],
+            "@security/*": ["./shared/security/*"],
+            "@services/*": ["./shared/services/*"],
+            "@type/*": ["./shared/types/*"],
+            "@utils/*": ["./shared/utils/*"],
+            "@validators/*": ["./shared/validators/*"],
+            "@public/*": ["./public/*"],
+            "@tools/*": ["./tools/*"]
+        }
+    },
+    "include": ["src/app"]
+}

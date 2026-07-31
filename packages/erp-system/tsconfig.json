@@ -1,0 +1,17 @@
+{
+    "extends": "../../tsconfig.base.json",
+    "compilerOptions": {
+        "module": "es2022",
+        "moduleResolution": "bundler",
+        "lib": ["esnext"],
+        "types": ["node"],
+
+        "paths": {
+            "@config/*": ["./src/config/*"],
+            "@features/*": ["./src/features/*"],
+            "@lib/*": ["./src/lib/*"],
+            "@messages/*": ["./src/messages/*"]
+        }
+    },
+    "include": ["src"]
+}

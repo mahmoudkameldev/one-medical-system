@@ -1,0 +1,9 @@
+{
+    "name": "agent-ai",
+    "private": true,
+    "description": "your description app",
+    "packageManager": "yarn@4.9.2",
+    "main": "./src/main.ts",
+    "version": "1.0.0",
+    "type": "module"
+}

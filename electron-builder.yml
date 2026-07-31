@@ -1,0 +1,45 @@
+# @see https://www.electron.build/configuration/configuration
+
+# General build configuration options for your Electron app are defined below.
+appId: com.one-medical.app
+productName: One Medical
+asar: true
+
+directories:
+    output: release/${version} # Output path for generated build files
+
+files:
+    - dist # Include frontend distribution files
+    - dist-electron # Include Electron main/renderer process builds
+
+publish:
+    provider: github
+    owner: mahmoudkameldev
+    repo: one-medical-system
+
+# NSIS installer settings for Windows packaging
+nsis:
+    oneClick: false # Enable classic "Next" installer wizard
+    perMachine: true # Install per machine (not per user)
+    allowElevation: true # Allow requesting elevation (admin rights)
+    runAfterFinish: true # Automatically run app after install
+    allowToChangeInstallationDirectory: true # Let user customize install location
+    deleteAppDataOnUninstall: true # Remove user data folder on uninstall
+
+# Platform-specific build settings for Windows, macOS, and Linux are defined below.
+win:
+    artifactName: ${productName}-Windows-${version}-Setup.${ext}
+    target:
+        - target: nsis
+          arch:
+              - x64
+
+mac:
+    artifactName: ${productName}-Mac-${version}-Installer.${ext}
+    target:
+        - dmg
+
+linux:
+    artifactName: ${productName}-Linux-${version}.${ext}
+    target:
+        - AppImage

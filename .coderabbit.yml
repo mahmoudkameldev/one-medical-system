@@ -1,0 +1,154 @@
+# ============================================================
+# CodeRabbit Configuration
+# Project: (Name Project) (Offline)
+# ============================================================
+
+language: en
+
+reviews:
+    profile: assertive
+
+    high_level_summary: true
+
+    poem: false
+
+    review_status: true
+
+    collapse_walkthrough: true
+
+    auto_review:
+        enabled: true
+
+        drafts: false
+
+    path_filters:
+        - "!dist/**"
+        - "!dist-electron/**"
+        - "!coverage/**"
+        - "!node_modules/**"
+        - "!**/*.min.js"
+        - "!**/*.lock"
+
+chat:
+    auto_reply: true
+
+knowledge_base:
+    learnings:
+        scope: auto
+
+    issues:
+        scope: auto
+
+# Review Instructions
+
+instructions: |
+
+    This repository follows strict engineering standards.
+
+    Prioritize architecture, maintainability, readability,
+    scalability, and security over personal style preferences.
+
+    Always respect the project's documentation inside:
+
+    documentation/
+
+    Follow these conventions:
+
+    - Naming conventions
+    - Comment conventions
+    - JSDoc conventions
+    - Folder structure
+    - Clean Architecture
+    - SOLID
+    - DRY
+    - KISS
+    - Separation of Concerns
+
+    Review comments should focus on:
+
+    • Architecture violations
+    • Incorrect abstraction
+    • Duplicate business logic
+    • Dead code
+    • Large components/functions
+    • Type safety
+    • Electron security
+    • IPC validation
+    • SQLite safety
+    • Performance issues
+    • React rendering issues
+    • Memory leaks
+    • Accessibility
+    • Error handling
+    • Logging
+    • Security
+
+    Avoid suggesting stylistic changes when the existing code
+    already follows the project conventions.
+
+    Prefer practical improvements over subjective opinions.
+
+# Path Rules
+
+path_instructions:
+    - path: "src/app/**"
+
+      instructions: |
+
+          Review as a senior React engineer.
+
+          Focus on:
+
+          - React performance
+          - Hooks correctness
+          - Component composition
+          - Accessibility
+          - Suspense
+          - Routing
+          - Rendering performance
+          - Avoid unnecessary re-renders
+
+    - path: "src/native/**"
+
+      instructions: |
+
+          Review as a senior Electron engineer.
+
+          Focus on:
+
+          - IPC security
+          - Context Isolation
+          - Context Bridge
+          - Main/Renderer separation
+          - Electron lifecycle
+          - Native APIs
+          - Process isolation
+
+    - path: "shared/**"
+
+      instructions: |
+
+          Keep modules framework-agnostic.
+
+          Reject framework-specific dependencies.
+
+          Encourage reusable business logic.
+
+    - path: "packages/**"
+
+      instructions: |
+
+          Packages must remain independent.
+
+          Avoid circular dependencies.
+
+          Public APIs should be minimal.
+
+    - path: "documentation/**"
+
+      instructions: |
+
+          Review for clarity,
+          consistency,
+          grammar,
+          and completeness.

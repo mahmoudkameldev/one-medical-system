@@ -1,0 +1,6 @@
+{
+    "js/ts.tsdk.path": "node_modules\\@typescript\\native-preview",
+    "cSpell.words": ["asar", "autodocs", "commitlint", "lglab", "nsis"],
+    "i18n-ally.localesPaths": ["shared/i18n"],
+    "js/ts.experimental.useTsgo": true
+}

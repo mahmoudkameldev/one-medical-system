@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+    - name: GitHub Community Support
+      url: https://github.com/orgs/community/discussions
+      about: Please ask questions and get help from the GitHub community.
+    - name: GitHub Security Bug Bounty
+      url: https://bounty.github.com/
+      about: Report security vulnerabilities in GitHub.

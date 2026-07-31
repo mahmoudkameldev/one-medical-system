@@ -1,0 +1,21 @@
+BLUE="\033[1;34m"
+NC="\033[0m"
+
+echo -e "\n" "${BLUE}staring now formatting code project...${NC}"
+yarn format
+
+echo -e "\n" "${BLUE}staring now checking code project...${NC}"
+yarn lint
+
+echo -e "\n" "${BLUE}staring now add changes...${NC}"
+git add .
+
+echo -e "\n" "${BLUE}staring now unit testing project...${NC}"
+yarn test
+
+echo -e "\n" "${BLUE}staring now unit e2e testing project...${NC}"
+yarn e2e:test
+
+echo -e "\n" "${BLUE}staring now build app for testing...${NC}"
+yarn build
+
